@@ -1,0 +1,79 @@
+body{
+background-image:url(https://png.pngtree.com/thumb_back/fh260/back_our/20190620/ourmid/pngtree-vector-school-bag-calculator-cyan-cartoon-banner-image_166801.jpg) ;
+background-size: cover;
+margin-top: 20px;
+}
+table{
+background-color:rgb(138, 184, 220);
+width: 90px;
+height:70px;
+border: 1px inset ;
+border-radius:none;
+margin-top:3cm;
+border-color: white;
+padding: 10px;
+border-spacing:none;
+}
+button{
+
+width: 80px;
+height: 80px;
+border:3px inset;
+border-color:white;
+font-size:medium;
+text-align:center;
+font-family:'Times New Roman','Times New Roman', Times, serif;
+color: black;
+border-radius: 1cm;
+box-shadow:1cm;
+}
+#input{
+    width: 11cm ;
+    height: 1cm;
+    font-size: x-large;
+    text-align: right;
+border-radius: 1.4cm;
+border-color: azure;
+border: 1px solid white;
+padding: 5px;
+}
+.Ac{
+    background-color: azure;
+
+}
+.Ac:hover{
+    background-color: rgb(139, 188, 229);
+    font-size: larger;
+    font-style: italic;
+}
+.number{
+    background-color: rgb(167, 174, 244);
+font-size: x-large;
+
+
+}
+
+.number:hover{
+    background-color: rgb(139, 157, 245);
+font-size: x-large;
+}
+.oper{
+    background-color: rgb(189, 181, 216);
+
+font-size: x-large;
+}
+.oper:hover{
+    background-color: rgb(151, 158, 233);
+
+font-size: x-large;
+}
+
+.ans{
+    background-color: rgb(141, 189, 231);
+}
+.ans:hover
+{
+    background-color: rgb(161, 205, 234);
+}.abc{
+    border-radius: 20px;
+}
