@@ -6,7 +6,7 @@ margin-top: 20px;
 table{
 background-color:rgb(138, 184, 220);
 width: 90px;
-height:70px;
+height:px;
 border: 1px inset ;
 border-radius:none;
 margin-top:3cm;
@@ -19,7 +19,7 @@ button{
 width: 80px;
 height: 80px;
 border:3px inset;
-border-color:white;
+border-color:rgb(0, 0, 0);
 font-size:medium;
 text-align:center;
 font-family:'Times New Roman','Times New Roman', Times, serif;
